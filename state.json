@@ -1,6 +1,6 @@
 {
   "last_heartbeat_date": "2026-12-05",
-  "last_modified_time": "2026-12-01T03:58:07.989Z",
+  "last_modified_time": "2026-12-07T08:06:58.073Z",
   "last_sell_alerted": {
     "DOHOME": false
   },
@@ -9,7 +9,7 @@
   },
   "last_valuations": {
     "DOHOME": {
-      "cagr_3y_premium": 12.7454,
+      "cagr_3y_premium": 13.0876,
       "fair_price_core": 2.80784,
       "fair_price_premium": 3.5098
     }
